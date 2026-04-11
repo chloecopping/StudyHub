@@ -15,16 +15,15 @@ body{
     color: white;
     padding: 0.5rem;
     margin: 1rem 0;
-
+    font-size: 1.5rem;
 }
-
 
 .mainContent{
     display: grid;
     grid-template-columns: 2fr 1fr;
     gap: 1rem;
 
-    max-width:95%;
+    margin: 0 3rem;
 
     align-items: center;
 
@@ -97,11 +96,14 @@ input{
 
     padding: 1rem 2rem;
 
+    border-top: 1px solid #333;
+
 }
 
 .footerLinks{
     margin: 1rem;
     padding: 1rem;
+    gap: 1.5rem;
 }
 
 .footerLinks a {
@@ -117,6 +119,7 @@ input{
 .copyright{
     margin: 0 3rem;
     font-size: 0.9rem;
+    flex: 1;
 }
 
 a:link{
