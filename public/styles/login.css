@@ -21,7 +21,7 @@ body{
 
 .mainContent{
     display: grid;
-    grid-template-columns: 3fr 1fr;
+    grid-template-columns: 4fr 1fr;
     gap: 1rem;
 
     align-items: center;
@@ -48,11 +48,17 @@ body{
     min-height: 100vh;
 
     place-items: center;
-    color: white;
     
     margin: 0.5rem;
     padding: 0.5rem;
 
+}
+
+.loginText{
+    margin: 2rem;
+    padding: 2rem;
+    background-color: rgb(255,255,255,0.75);
+    border-radius: 5px;
 }
 
 .button{
@@ -68,6 +74,6 @@ body{
 }
 
 input{
-    padding: 0.7rem;
-    border-radius: 5px;
+    padding: 0.5rem;
+    border-radius: px;
 }

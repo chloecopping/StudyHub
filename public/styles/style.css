@@ -28,7 +28,7 @@ ul li a:hover {
 }
 
 /* IMAGE GALLERY */
-div.gallery {
+.gallery {
   display: flex;
   flex-wrap: wrap;
   justify-content: flex-start;
@@ -44,9 +44,9 @@ div.gallery {
   border: 1px solid #777;
 }
 
-.gallery-item {
-  width: 200px;
-  height: 200px;
+.gallery-item img {
+  width: 100%;
+  height: auto;
 }
 
 /* LOGO */
