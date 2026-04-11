@@ -41,7 +41,6 @@
     "undici-types": "^7.19.2",
     "vary": "^1.1.2"
   },
-  "devDependencies": {},
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
@@ -55,5 +54,8 @@
   "bugs": {
     "url": "https://github.com/chloecopping/StudyHub/issues"
   },
-  "homepage": "https://github.com/chloecopping/StudyHub#readme"
+  "homepage": "https://github.com/chloecopping/StudyHub#readme",
+  "devDependencies": {
+    "@types/express": "^5.0.6"
+  }
 }
