@@ -1,6 +1,6 @@
 @font-face{
     font-family: montserrat;
-    src: url(../assets/Montserrat/Montserrat-VariableFont_wght.ttf)
+    src: url(../../assets/Montserrat/Montserrat-VariableFont_wght.ttf)
 }
 
 body{
@@ -21,7 +21,7 @@ body{
 
 .mainContent{
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 3fr 1fr;
     gap: 1rem;
 
     align-items: center;
@@ -36,7 +36,6 @@ body{
 
 .loginForm{
     display: grid;
-    justify-content: center;
 }
 
 .loginPrompt{
@@ -54,4 +53,21 @@ body{
     margin: 0.5rem;
     padding: 0.5rem;
 
+}
+
+.button{
+    padding: 0.7rem;
+    border: none;
+    border-radius: 8px;
+
+    background: #00558e;
+    color: white;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+input{
+    padding: 0.7rem;
+    border-radius: 5px;
 }
