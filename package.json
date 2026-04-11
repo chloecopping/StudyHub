@@ -1,0 +1,33 @@
+{
+  "name": "studyhub",
+  "version": "1.0.0",
+  "description": "John Abbott College manually reserves study rooms and still uses pencil and paper to keep track of them!\r It's time for an upgrade where students can reserve and view these rooms with just a click.",
+  "main": "dist/server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node dist/server.js",
+    "dev": "ts-node src/server.ts",
+    "build": "tsc"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chloecopping/StudyHub.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/chloecopping/StudyHub/issues"
+  },
+  "homepage": "https://github.com/chloecopping/StudyHub#readme",
+  "dependencies": {
+    "dotenv": "^17.4.1",
+    "express": "^5.2.1",
+    "mongodb": "^7.1.1",
+    "typescript": "^6.0.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.6.0"
+  }
+}

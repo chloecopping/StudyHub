@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      async function loadRooms() {
+        const res = await fetch("/rooms");
+        const rooms = await res.json();
+        console.log(rooms);
+      }
+      loadRooms();
+    </script>
+  </head>
+  <body>
+    TEST
+  </body>
+</html>
