@@ -58,7 +58,7 @@ body{
     margin: 2rem;
     padding: 2rem;
     background-color: rgb(255,255,255,0.75);
-    border-radius: 5px;
+    border-radius: 8px;
 }
 
 .button{
@@ -76,4 +76,8 @@ body{
 input{
     padding: 0.5rem;
     border-radius: px;
+}
+
+.logoJAC{
+    max-width: 15rem;
 }
