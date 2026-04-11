@@ -5,6 +5,7 @@
 
 body{
     font-family: "montserrat";
+    margin: 0;
 }
 
 .pageTitle{
@@ -13,8 +14,7 @@ body{
     background-color: #00558e;
     color: white;
     padding: 0.5rem;
-    margin-top: 1rem;
-    margin-bottom: 1rem;
+    margin: 1rem 0;
 
 }
 
@@ -74,7 +74,7 @@ body{
 
 input{
     padding: 0.5rem;
-    border-radius: px;
+    border-radius: 3px;
 }
 
 .logoJAC{
