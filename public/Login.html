@@ -29,12 +29,24 @@
                 <form action="actionpage.php" method="post" class="loginForm">
 
                     <label for="studentID">Student ID</label>
-                    <input type="text" placeholder="0000000" name="studentID" inputmode="numeric" pattern="[0-9]*" required>
+                    <input 
+                        type="text"
+                        placeholder="0000000"
+                        name="studentID"
+                        inputmode="numeric"
+                        pattern="[0-9]{7}"
+                        required
+                    >
         
                     <br>
 
                     <label for="password">Password</label>
-                    <input type="password" placeholder="*********" name="password" required>
+                    <input 
+                        type="password"
+                        placeholder="*********"
+                        name="password"
+                        required
+                    >
         
                     <br>
 
@@ -46,6 +58,13 @@
 
         <div class="footer">
             <img src="./images/white-JAC-logo.png" alt="JAC logo in the footer" class="whiteLogo">
+            <div class="copyright">
+                <p>Copyright © 2025 John Abbott College</p>
+            </div>
+            <div class="footerLinks">
+                <a href="https://johnabbott.qc.ca/accessibility/">Accessibility</a>
+                <a href="https://johnabbott.qc.ca/privacy-policy/">Online Privary Statement</a>
+            </div>
         </div>
 
     </body>

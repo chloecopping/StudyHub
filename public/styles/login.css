@@ -18,13 +18,17 @@ body{
 
 }
 
+
 .mainContent{
     display: grid;
-    grid-template-columns: 3fr 1fr;
+    grid-template-columns: 2fr 1fr;
     gap: 1rem;
+
+    max-width:95%;
 
     align-items: center;
 
+    margin-bottom: 1rem;
 }
 
 .libraryImg{
@@ -35,6 +39,7 @@ body{
 
 .loginForm{
     display: grid;
+    margin-right: 1.5rem;
 }
 
 .loginPrompt{
@@ -54,9 +59,9 @@ body{
 }
 
 .loginText{
-    margin: 2rem;
-    padding: 2rem;
-    background-color: rgb(255,255,255,0.75);
+    margin: 3rem;
+    padding: 3rem;
+    background-color: rgb(255,255,255,0.8);
     border-radius: 8px;
 }
 
@@ -78,10 +83,48 @@ input{
 }
 
 .logoJAC{
-    max-width: 16rem;
+    max-width:20rem;
+    padding: 1rem;
 }
 
 .footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
     background-color: black;
+    color: #9199a0;
+
+    padding: 1rem 2rem;
+
 }
 
+.footerLinks{
+    margin: 1rem;
+    padding: 1rem;
+}
+
+.footerLinks a {
+    font-size: 0.9rem;
+}
+
+.whiteLogo{
+    padding: 0.5rem;
+    margin: 0.5rem;
+    max-width: 14rem;
+}
+
+.copyright{
+    margin: 0 3rem;
+    font-size: 0.9rem;
+}
+
+a:link{
+    color:#9199a0;
+    text-decoration: none;
+}
+
+a:hover{
+    color: #cfd5db;
+    text-decoration: none;
+}
