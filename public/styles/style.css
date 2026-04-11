@@ -35,8 +35,18 @@ ul li a:hover {
 }
 
 .gallery-item {
-  width: 250px;
-  height: 250px;
+  margin: 5px;
+  border: 1px solid #ccc;
+  width: 180px;
+}
+
+.gallery-item:hover {
+  border: 1px solid #777;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: auto;
 }
 
 /* LOGO */
