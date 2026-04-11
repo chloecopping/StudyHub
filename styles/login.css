@@ -7,14 +7,33 @@ body{
     font-family: "montserrat";
 }
 
-header{
+.pageTitle{
     display: grid;
     justify-content: center;
+    background-color: #00558e;
+    color: white;
+    padding: 0.5rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
 
 }
 
-.loginForm{
-    display: grid;
-    justify-content: center;
 
+.mainContent{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+
+    align-items: center;
+
+}
+
+.libraryImg{
+    width: 100%;
+    height: auto;
+    
+}
+
+.loginForm{
+    
 }
