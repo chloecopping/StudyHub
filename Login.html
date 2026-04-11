@@ -3,13 +3,13 @@
     <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="./styles/login.css" />
+    <link rel="stylesheet" href="./public/styles/login.css" />
     <title>Login</title>
     </head>
     <body>
 
         <header>
-            <img src="./images/JAC-logo.png" alt="JAC logo" class="logoJAC">
+            <img src="../images/JAC-logo.png" alt="JAC logo" class="logoJAC">
         </header>
 
         <main>
@@ -27,12 +27,12 @@
                 <form action="actionpage.php" method="post" class="loginForm">
 
                     <label for="studentID">Student ID</label>
-                    <input type="number" placeholder="0000000" name="studentID" required>
+                    <input type="text" placeholder="0000000" name="studentID" inputmode="numeric" pattern="[0-9]*" required>
         
                     <br>
 
                     <label for="password">Password</label>
-                    <input type="text" placeholder="*********" name="password" required>
+                    <input type="password" placeholder="*********" name="password" required>
         
                     <br>
 
