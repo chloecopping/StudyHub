@@ -1,3 +1,14 @@
+/* FONT */
+@font-face {
+  font-family: montserrat;
+  src: url(../assets/Montserrat/Montserrat-VariableFont_wght.ttf);
+}
+
+body {
+  font-family: "montserrat";
+  margin: 0;
+}
+
 /* NAV BAR */
 ul {
   list-style-type: none;
@@ -37,23 +48,78 @@ ul li a:hover {
 /* IMAGE GALLERY */
 .gallery {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-start;
+  background-color: #00558e;
+  border-top: 2px solid #00558e;
+  border-bottom: 2px solid #00558e;
+  overflow-x: auto;
+  gap: 1rem;
+  padding: 1rem;
+  margin-bottom: 3rem;
+  scroll-behavior: smooth;
 }
 
 .gallery-item {
-  margin: 5px;
-  border: 1px solid #ccc;
-  width: 250px;
-  height: 250px;
+  height: 400px;
+  width: 400px;
 }
 
 .gallery-item:hover {
-  border: 1px solid #777;
+  transform: scale(1.05);
 }
 
 /* LOGO */
 .JAC-logo {
   width: 250px;
   height: auto;
+}
+
+button {
+  border: none;
+}
+
+/* FOOTER */
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: black;
+    color: #9199a0;
+
+    padding: 1rem 2rem;
+
+    border-top: 1px solid #333;
+
+}
+
+.footerLinks{
+    margin: 1rem;
+    padding: 1rem;
+    gap: 1.5rem;
+}
+
+.footerLinks a {
+    font-size: 0.9rem;
+}
+
+.whiteLogo{
+    padding: 0.5rem;
+    margin: 0.5rem;
+    max-width: 14rem;
+}
+
+.copyright{
+    margin: 0 3rem;
+    font-size: 0.9rem;
+    flex: 1;
+}
+
+a:link{
+    color:#9199a0;
+    text-decoration: none;
+}
+
+a:hover{
+    color: #cfd5db;
+    text-decoration: none;
 }

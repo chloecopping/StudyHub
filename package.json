@@ -42,7 +42,10 @@
     "vary": "^1.1.2"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node dist/server.js",
+    "worker": "node dist/updateAllRooms.js",
+    "dev": "concurrently \"nodemon src/server.ts\" \"nodemon src/worker.ts\""
   },
   "repository": {
     "type": "git",
@@ -56,6 +59,8 @@
   },
   "homepage": "https://github.com/chloecopping/StudyHub#readme",
   "devDependencies": {
-    "@types/express": "^5.0.6"
+    "@types/express": "^5.0.6",
+    "concurrently": "^9.2.1",
+    "nodemon": "^3.1.14"
   }
 }
