@@ -18,7 +18,6 @@ body{
 
 }
 
-
 .mainContent{
     display: grid;
     grid-template-columns: 3fr 1fr;
@@ -79,5 +78,5 @@ input{
 }
 
 .logoJAC{
-    max-width: 15rem;
+    max-width: 16rem;
 }
