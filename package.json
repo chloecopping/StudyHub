@@ -15,5 +15,8 @@
   "bugs": {
     "url": "https://github.com/chloecopping/StudyHub/issues"
   },
-  "homepage": "https://github.com/chloecopping/StudyHub#readme"
+  "homepage": "https://github.com/chloecopping/StudyHub#readme",
+  "dependencies": {
+    "mongodb": "^7.1.1"
+  }
 }
