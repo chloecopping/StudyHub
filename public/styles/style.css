@@ -1,3 +1,14 @@
+/* FONT */
+@font-face{
+  font-family: montserrat;
+  src: url(../../assets/Montserrat/Montserrat-VariableFont_wght.ttf)
+}
+
+body{
+  font-family: "montserrat";
+  margin: 0;
+}
+
 /* NAV BAR */
 ul {
   list-style-type: none;
@@ -9,10 +20,6 @@ ul {
 
 ul li {
   float: left;
-}
-
-button {
-  border: none;
 }
 
 ul li a {
@@ -30,19 +37,23 @@ ul li a:hover {
 /* IMAGE GALLERY */
 .gallery {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-start;
+  background-color: #00558e;
+  border-top: 2px solid #00558e;
+  border-bottom: 2px solid #00558e;
+  overflow-x: auto;
+  gap: 1rem;
+  padding: 1rem;
+  scroll-behavior: smooth;
 }
 
 .gallery-item {
-  margin: 5px;
-  border: 1px solid #ccc;
-  width: 250px;
-  height: 250px;
+  height: 400px;
+  width: 400px;
 }
 
 .gallery-item:hover {
-  border: 1px solid #777;
+  transform: scale(1.05);
+  
 }
 
 /* LOGO */
@@ -51,4 +62,12 @@ ul li a:hover {
   height: auto;
 }
 
+button {
+  border: none;
+}
+
+/* FOOTER */
+.footer {
+  background-color: black;
+}
 
