@@ -1,6 +1,7 @@
 .box {
-  width: 20vh;
-  height: 20vh;
-  background-color: aqua;
-  margin: 50%;
+  background-color: antiquewhite;
+}
+
+img {
+  width: 100%;
 }
