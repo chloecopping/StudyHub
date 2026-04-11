@@ -28,23 +28,23 @@ ul li a:hover {
 }
 
 /* IMAGE GALLERY */
-div.gallery {
+.gallery {
   display: flex;
   flex-wrap: wrap;
   justify-content: flex-start;
 }
 
-div.gallery-item {
+.gallery-item {
   margin: 5px;
   border: 1px solid #ccc;
   width: 180px;
 }
 
-div.gallery-item:hover {
+.gallery-item:hover {
   border: 1px solid #777;
 }
 
-div.gallery-item img {
+.gallery-item img {
   width: 100%;
   height: auto;
 }
