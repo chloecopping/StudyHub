@@ -41,8 +41,12 @@
     "vary": "^1.1.2"
   },
   "devDependencies": {
+<<<<<<< HEAD
+    "@types/express": "^5.0.6"
+=======
     "@types/express": "^5.0.6",
     "typescript": "^6.0.2"
+>>>>>>> bfa9693ec41cf21bf94e21eb3858339d69861c74
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
