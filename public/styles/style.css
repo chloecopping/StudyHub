@@ -15,6 +15,13 @@ button {
   border: none;
 }
 
+.gallery-item {
+  margin: 2rem;
+}
+
+.gallery-header {
+  margin: 2rem;
+}
 ul li a {
   display: block;
   color: white;
@@ -50,5 +57,3 @@ ul li a:hover {
   width: 250px;
   height: auto;
 }
-
-
