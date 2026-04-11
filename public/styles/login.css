@@ -4,22 +4,11 @@
 }
 
 body{
-    margin: 0;
     font-family: "montserrat";
-
-    display: grid;
-    grid-template-rows: auto auto 1fr;
-    min-height: 100vh;
-}
-
-header{
-    padding: 0.5rem;
-    margin: 0.5rem;
 }
 
 .pageTitle{
     display: grid;
-    width: 100%;
     justify-content: center;
     background-color: #00558e;
     color: white;
@@ -32,10 +21,17 @@ header{
 
 .mainContent{
     display: grid;
-    grid-template-columns: 3fr 1fr;
-    gap: 0.5rem;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+
     align-items: center;
 
+}
+
+.libraryImg{
+    width: 100%;
+    height: auto;
+    
 }
 
 .loginForm{
@@ -57,19 +53,5 @@ header{
     
     margin: 0.5rem;
     padding: 0.5rem;
-
-}
-
-
-.button{
-    padding: 0.7rem;
-    border: none;
-    border-radius: 8px;
-
-    background: #00558e;
-    color: white;
-    font-weight: bold;
-
-    cursor: pointer;
 
 }
