@@ -28,25 +28,15 @@ ul li a:hover {
 }
 
 /* IMAGE GALLERY */
-div.gallery {
+.gallery {
   display: flex;
   flex-wrap: wrap;
   justify-content: flex-start;
 }
 
 .gallery-item {
-  margin: 5px;
-  border: 1px solid #ccc;
-  width: 180px;
-}
-
-.gallery-item:hover {
-  border: 1px solid #777;
-}
-
-.gallery-item {
-  width: 200px;
-  height: 200px;
+  width: 250px;
+  height: 250px;
 }
 
 /* LOGO */
