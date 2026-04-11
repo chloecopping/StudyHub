@@ -4,11 +4,17 @@
 }
 
 body{
+    margin: 0;
     font-family: "montserrat";
+
+    display: grid;
+    grid-template-rows: auto auto 1fr;
+    min-height: 100vh;
 }
 
 .pageTitle{
     display: grid;
+    width: 100%;
     justify-content: center;
     background-color: #00558e;
     color: white;
@@ -21,19 +27,30 @@ body{
 
 .mainContent{
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1rem;
-
+    grid-template-columns: 3fr 1fr;
+    gap: 0.5rem;
     align-items: center;
 
 }
 
-.libraryImg{
-    width: 100%;
-    height: auto;
-    
+.loginForm{
+    display: grid;
+    justify-content: center;
 }
 
-.loginForm{
+.loginPrompt{
+    display: grid;
+    position: relative;
+    background-image: url(../images/library.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    min-height: 100vh;
+
+    place-items: center;
+    color: white;
     
+    margin: 0.5rem;
+    padding: 0.5rem;
+
 }
