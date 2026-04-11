@@ -1,10 +1,10 @@
 /* FONT */
-@font-face{
+@font-face {
   font-family: montserrat;
-  src: url(../../assets/Montserrat/Montserrat-VariableFont_wght.ttf)
+  src: url(../assets/Montserrat/Montserrat-VariableFont_wght.ttf);
 }
 
-body{
+body {
   font-family: "montserrat";
   margin: 0;
 }
@@ -54,7 +54,6 @@ ul li a:hover {
 
 .gallery-item:hover {
   transform: scale(1.05);
-  
 }
 
 /* LOGO */
