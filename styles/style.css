@@ -18,3 +18,7 @@ ul li a{
     padding: 1rem;
     text-decoration: none;
 }
+
+ul li a:hover {
+    background-color: #06446d;
+}
