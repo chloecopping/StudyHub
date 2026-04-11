@@ -1,10 +1,11 @@
 @font-face{
     font-family: montserrat;
-    src: url(../assets/Montserrat/Montserrat-VariableFont_wght.ttf)
+    src: url(../../assets/Montserrat/Montserrat-VariableFont_wght.ttf)
 }
 
 body{
     font-family: "montserrat";
+    margin: 0;
 }
 
 .pageTitle{
@@ -13,15 +14,13 @@ body{
     background-color: #00558e;
     color: white;
     padding: 0.5rem;
-    margin-top: 1rem;
-    margin-bottom: 1rem;
+    margin: 1rem 0;
 
 }
 
-
 .mainContent{
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 3fr 1fr;
     gap: 1rem;
 
     align-items: center;
@@ -36,7 +35,6 @@ body{
 
 .loginForm{
     display: grid;
-    justify-content: center;
 }
 
 .loginPrompt{
@@ -49,9 +47,41 @@ body{
     min-height: 100vh;
 
     place-items: center;
-    color: white;
     
     margin: 0.5rem;
     padding: 0.5rem;
 
 }
+
+.loginText{
+    margin: 2rem;
+    padding: 2rem;
+    background-color: rgb(255,255,255,0.75);
+    border-radius: 8px;
+}
+
+.button{
+    padding: 0.7rem;
+    border: none;
+    border-radius: 8px;
+
+    background: #00558e;
+    color: white;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+input{
+    padding: 0.5rem;
+    border-radius: 3px;
+}
+
+.logoJAC{
+    max-width: 16rem;
+}
+
+.footer{
+    background-color: black;
+}
+

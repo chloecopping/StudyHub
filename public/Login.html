@@ -3,14 +3,13 @@
     <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="./public/styles/login.css" />
+    <link rel="stylesheet" href="./styles/login.css" />
     <title>Login</title>
     </head>
     <body>
 
         <header>
             <img src="./images/JAC-logo.png" alt="JAC logo" class="logoJAC">
-
         </header>
 
         <main>
@@ -20,7 +19,12 @@
 
             <div class="mainContent">
 
-                <img src="./images/library.jpg" alt="JAC library" class="libraryImg">
+                <div class="loginPrompt">
+                    <h3 class="loginText">
+                    Need a quiet place to focus? <br>
+                    Sign in to your JAC account to book a library study room. 
+                    </h3>
+                </div>
 
                 <form action="actionpage.php" method="post" class="loginForm">
 
@@ -39,6 +43,10 @@
                 </form>
             </div>
         </main>
+
+        <div class="footer">
+            <img src="./images/white-JAC-logo.png" alt="JAC logo in the footer" class="whiteLogo">
+        </div>
 
     </body>
 
