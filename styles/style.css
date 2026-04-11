@@ -30,8 +30,8 @@ iframe {
     border: none;
 }
 
-/* HEADER */
-.header {
-    width: 10px;
+/* LOGO */
+.JAC-logo {
+    width: 250px;
     height: auto;
 }
