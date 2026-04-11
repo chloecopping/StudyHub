@@ -35,5 +35,23 @@ body{
 }
 
 .loginForm{
+    display: grid;
+    justify-content: center;
+}
+
+.loginPrompt{
+    display: grid;
+    position: relative;
+    background-image: url(../images/library.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    min-height: 100vh;
+
+    place-items: center;
+    color: white;
     
+    margin: 0.5rem;
+    padding: 0.5rem;
+
 }
