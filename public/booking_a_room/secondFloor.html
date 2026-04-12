@@ -27,9 +27,34 @@
     </ul>
     <div class="first">
       <img src="../images/map_secondFloor.png" />
-      <button onmouseover="displayAllRoom11()" id="room11"></button>
-      <button onmouseover="displayAllRoom12()" id="room12"></button>
-      <button onmouseover="displayAllRoom13()" id="room13"></button>
+      <button
+        onclick="
+          localStorage.setItem('room', 'L208');
+          location.href = '/single/L208';
+        "
+        id="room11"
+      ></button>
+      <button
+        onclick="
+          localStorage.setItem('room', 'L209');
+          location.href = '/single/L209';
+        "
+        id="room12"
+      ></button>
+      <button
+        onclick="
+          localStorage.setItem('room', 'L136');
+          location.href = '/single/L136';
+        "
+        id="room13"
+      ></button>
+      <button
+        onclick="
+          localStorage.setItem('room', 'L210');
+          location.href = '/single/L210';
+        "
+        id="room14"
+      ></button>
     </div>
   </body>
 </html>
