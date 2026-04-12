@@ -6,73 +6,95 @@
     <link rel="stylesheet" href="./styles/listRooms.css" />
     <title>Document</title>
     <script>
+      async function loadRooms() {
+        const res = await fetch("/rooms");
+        const rooms = await res.json();
+        const list = document.getElementById("roomList");
+        list.innerHTML = ""; // clear old content
+        rooms.forEach((room) => {
+          const currentTime = document.createElement("p");
+          currentTime.classList.add("time");
+          const div = document.createElement("div");
+          div.innerHTML = "";
+          const timeDiv = document.createElement("div");
+          const bookedDiv = document.createElement("div");
+          div.classList.add("room");
+          const li = document.createElement("li");
+          const name = document.createElement("h2");
+          const minCap = document.createElement("p");
+          const maxCap = document.createElement("p");
+          const allTime = document.createElement("div");
+          const button = document.createElement("button");
+          const isBooked = document.createElement("p");
+          const isOvertime = document.createElement("p");
+          minCap.textContent = ` Minimum Capacity: ${room.minCapacity}`;
+          maxCap.textContent = `Maximum Capacity: ${room.maxCapacity}`;
+          isBooked.textContent = `${room.isBooked ? "Room has been booked" : room.isRequested ? "Room has been requested" : "Room is available to use"}`;
+          isOvertime.textContent = `${room.isOvertime ? "Room has gone over limit" : ""}`;
+          currentTime.textContent = `Minutes since booked: ${room.bookedTime}`;
+          name.textContent = `${room.roomName}`;
+          button.textContent = `${room.isBooked ? "Release" : room.isRequested ? "Confirm" : "Available"}`;
+          button.setAttribute("data-room", room.roomName);
+          const buttons = Array.from(
+            document.getElementsByClassName("actionBtn"),
+          );
+          list.addEventListener("click", (e) => {
+            const button = e.target;
 
-                        async function loadRooms() {
-                          const res = await fetch("/rooms");
-                          const rooms = await res.json();
-                          const list = document.getElementById("roomList");
-                          list.innerHTML = ""; // clear old content
-                          rooms.forEach((room) => {
-                            const currentTime = document.createElement("p");
-                            currentTime.classList.add("time");
-                            const div = document.createElement("div");
-                            div.innerHTML = "";
-                            const timeDiv = document.createElement("div");
-                            const bookedDiv = document.createElement("div");
-                            div.classList.add("room");
-                            const li = document.createElement("li");
-                            const name = document.createElement("h2");
-                            const minCap = document.createElement("p");
-                            const maxCap = document.createElement("p");
-                            const allTime = document.createElement("div");
-                            const button = document.createElement("button");
-                            const isBooked = document.createElement("p");
-                            const isOvertime = document.createElement("p");
-                            minCap.textContent = ` Minimum Capacity: ${room.minCapacity}`;
-                            maxCap.textContent = `Maximum Capacity: ${room.maxCapacity}`;
-                            isBooked.textContent = `${room.isBooked ? "Room has been booked" : room.isRequested ? "Room has been requested" : "Room is available to use"}`;
-                            isOvertime.textContent = `${room.isOvertime ? "Room has gone over limit" : ""}`;
-                            currentTime.textContent = `Minutes since booked: ${room.bookedTime}`;
-                            name.textContent = `${room.roomName}`;
-                            button.textContent = `${room.isBooked ? "Release" : room.isRequested ? "Confirm" : "Available"}`;
-                            button.setAttribute("data-room", room.roomName);
-                            button.classList.add("actionBtn");
-                            allTime.appendChild(minCap);
-                            allTime.appendChild(maxCap);
-                            timeDiv.appendChild(currentTime);
-                            bookedDiv.appendChild(isBooked);
-                            bookedDiv.appendChild(isOvertime);
+            if (!button.classList.contains("actionBtn")) return;
 
-                            button.addEventListener("click", () => {
-                              updateRoom(button.dataset.room); // non-null assertion
-                            });
+            if (button.textContent.trim() === "Release") {
+              const roomName = button.getAttribute("data-room");
+              releaseRoom(roomName);
+            } else if (button.textContent.trim() === "Confirm") {
+              const roomName = button.getAttribute("data-room");
+              bookRoom(roomName);
+            } else {
+              const roomName = button.getAttribute("data-room");
+              requestRoom(roomName);
+            }
+          });
+          button.classList.add("actionBtn");
+          allTime.appendChild(minCap);
+          allTime.appendChild(maxCap);
+          timeDiv.appendChild(currentTime);
+          bookedDiv.appendChild(isBooked);
+          bookedDiv.appendChild(isOvertime);
 
-                            div.appendChild(li);
-                            div.appendChild(allTime);
-                            div.appendChild(timeDiv);
-                            div.appendChild(bookedDiv);
-                            div.appendChild(button);
-                            li.appendChild(name);
-                            list.appendChild(div);
-                          });
-                        }
-                  async function releaseRoom(roomName) {
-                    await fetch("/release-room", {
-                      method: "POST",
-                      headers: { "Content-Type": "application/json" },
-                      body: JSON.stringify({ roomName })
-                    });
-      const button = document.getElementsByClassName("actionBtn")
-                    button.addEventListener("click", () => {
-              if (button.textContent === "Release") {
-                releaseRoom(button.dataset.room);
-              }
-            });
+          div.appendChild(li);
+          div.appendChild(allTime);
+          div.appendChild(timeDiv);
+          div.appendChild(bookedDiv);
+          div.appendChild(button);
+          li.appendChild(name);
+          list.appendChild(div);
+        });
+      }
+      async function releaseRoom(roomName) {
+        await fetch("/release-room", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ roomName: roomName }),
+        });
+      }
+      async function bookRoom(roomName) {
+        await fetch("/book-room", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ roomName: roomName }),
+        });
+      }
+      async function requestRoom(roomName) {
+        await fetch("/request-room", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ roomName: roomName }),
+        });
+      }
 
+      loadRooms();
 
-                        loadRooms();
-
-                        setInterval(loadRooms, 2000);
+      setInterval(loadRooms, 2000);
     </script>
   </head>
   <body>
