@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./styles/login.css" />
+    <script defer src="../src/Login.js"></script>
     <title>Login</title>
     </head>
     <body>
@@ -26,7 +27,7 @@
                     </h3>
                 </div>
 
-                <form action="actionpage.php" method="post" class="loginForm">
+                <form action="actionpage.php" method="post" class="loginForm" onsubmit="handleSubmit(event)">
 
                     <label for="studentID">Student ID</label>
                     <input 
@@ -35,6 +36,7 @@
                         name="studentID"
                         inputmode="numeric"
                         pattern="[0-9]{7}"
+                        id="studentID"
                         required
                     >
         
@@ -45,6 +47,7 @@
                         type="password"
                         placeholder="*********"
                         name="password"
+                        id="password"
                         required
                     >
         
