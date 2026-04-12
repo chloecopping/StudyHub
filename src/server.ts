@@ -21,6 +21,41 @@ app.get("/rooms", async (req, res) => {
   }
 });
 
+app.get("/single/:name", async (req, res) => {
+  try {
+    let name = req.params.name;
+    const db = await getDB();
+    const rooms = await db.collection("studyHub").findOne({ roomName: name });
+    res.json(rooms);
+  } catch (err) {
+    console.error("Error in /rooms:", err);
+    res.status(500).json({ error: "Server error" });
+  }
+});
+app.post("/release-room", async (req, res) => {
+  try {
+    const { roomNumber } = req.body;
+
+    const db = await getDB();
+    await db.collection("studyHub").updateOne(
+      { roomNumber },
+      {
+        $set: {
+          isBooked: false,
+          bookedTime: 0,
+          isOvertime: false,
+          isRequested: false,
+        },
+      },
+    );
+
+    res.json({ success: true });
+  } catch (err) {
+    console.error("Error releasing room:", err);
+    res.status(500).json({ error: "Server error" });
+  }
+});
+
 app.listen(PORT, () => {
   console.log(`Server running at http://localhost:${PORT}`);
 });

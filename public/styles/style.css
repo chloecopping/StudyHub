@@ -35,7 +35,7 @@ button {
 }
 ul li a {
   display: block;
-  color: white;
+  color: white !important;
   text-align: center;
   padding: 1rem;
   text-decoration: none;
@@ -59,12 +59,11 @@ ul li a:hover {
   overflow-x: auto;
   gap: 1rem;
   padding: 1rem;
-  margin-bottom: 3rem;
   scroll-behavior: smooth;
 }
 
-.galleryTitle{
-  margin: 1rem;
+.gallery-title{
+  margin: 0 1rem ;
   padding: 1rem;
 }
 
