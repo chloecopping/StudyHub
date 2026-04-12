@@ -7,6 +7,16 @@
 body {
   font-family: "montserrat";
   margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+html, body {
+    height: 100%;
+}
+
+main {
+    flex: 1;
 }
 
 /* NAV BAR */
@@ -39,29 +49,47 @@ ul li a:hover {
 }
 
 /* SCHEDULE TABLE */
-.schedule-title {
-    margin: 1rem;
-    padding: 1rem;
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
 }
 
-table, th, td {
-    padding-top: 10px;
-    padding-bottom: 10px;
-    padding-left: 10px;
-    padding-right: 60px;
-    border: 1px solid #06446d;
-    border-collapse: collapse;
-    
+.schedule-title {
+    font-size: 28px;
+    font-weight: 600;
+    text-align: center;
+}
+
+th {
+    background-color: #00558e;
+    color: white;
+    font-weight: 600;
+    font-size: 18px;
+    padding: 15px 25px;
+}
+
+td {
+    padding: 15px 25px;
+    text-align: center;
+    font-size: 18px;
+}
+
+tr:nth-child(even) {
+    background-color: #f5f7fa;
+}
+
+tr:hover {
+    background-color: #e6f0f8;
+    transition: 0.2s;
 }
 
 table {
-    margin: 2rem;
+    max-width: 600px;
+    margin: 10px auto;
     padding: 1rem;
 }
 
-.table-header {
-    background-color: #b3d7f0;
-}
 /* LOGO */
 .JAC-logo {
   width: 250px;

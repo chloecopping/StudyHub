@@ -35,16 +35,31 @@
           name.textContent = `${room.roomName}`;
           button.textContent = `${room.isBooked ? "Release" : room.isRequested ? "Confirm" : "Available"}`;
           button.setAttribute("data-room", room.roomName);
+          const buttons = Array.from(
+            document.getElementsByClassName("actionBtn"),
+          );
+          list.addEventListener("click", (e) => {
+            const button = e.target;
+
+            if (!button.classList.contains("actionBtn")) return;
+
+            if (button.textContent.trim() === "Release") {
+              const roomName = button.getAttribute("data-room");
+              releaseRoom(roomName);
+            } else if (button.textContent.trim() === "Confirm") {
+              const roomName = button.getAttribute("data-room");
+              bookRoom(roomName);
+            } else {
+              const roomName = button.getAttribute("data-room");
+              requestRoom(roomName);
+            }
+          });
           button.classList.add("actionBtn");
           allTime.appendChild(minCap);
           allTime.appendChild(maxCap);
           timeDiv.appendChild(currentTime);
           bookedDiv.appendChild(isBooked);
           bookedDiv.appendChild(isOvertime);
-
-          button.addEventListener("click", () => {
-            updateRoom(button.dataset.room); // non-null assertion
-          });
 
           div.appendChild(li);
           div.appendChild(allTime);
@@ -59,15 +74,23 @@
         await fetch("/release-room", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ roomName }),
+          body: JSON.stringify({ roomName: roomName }),
         });
       }
-      const button = document.getElementsByClassName("actionBtn");
-      button.addEventListener("click", () => {
-        if (button.textContent === "Release") {
-          releaseRoom(button.dataset.room);
-        }
-      });
+      async function bookRoom(roomName) {
+        await fetch("/book-room", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ roomName: roomName }),
+        });
+      }
+      async function requestRoom(roomName) {
+        await fetch("/request-room", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ roomName: roomName }),
+        });
+      }
 
       loadRooms();
 
