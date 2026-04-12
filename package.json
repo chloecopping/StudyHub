@@ -44,8 +44,7 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node dist/server.js",
-    "worker": "node dist/updateAllRooms.js",
-    "dev": "concurrently \"nodemon src/server.ts\" \"nodemon src/worker.ts\""
+    "worker": "node dist/updateAllRooms.js"
   },
   "repository": {
     "type": "git",
