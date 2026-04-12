@@ -1,3 +1,6 @@
+body {
+  display: block;
+}
 .second {
   float: left;
   width: 90.3%;
@@ -23,8 +26,16 @@
   background-repeat: no-repeat;
 }
 
+.room1 {
+  width: 10vh;
+  height: 2vh;
+  background-color: #00558e;
+}
+
 .sidebar {
+  /* display: block; */
   float: right;
+  position: static;
 }
 .ulSideBar {
   list-style-type: none;
@@ -35,7 +46,7 @@
 }
 
 li a > .sidebar {
-  display: block;
+  /* display: block; */
   color: #00558e;
   padding: 0.073vh 1.48vh;
   text-decoration: none;
