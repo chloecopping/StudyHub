@@ -38,6 +38,30 @@ ul li a:hover {
   background-color: #06446d;
 }
 
+/* SCHEDULE TABLE */
+.schedule-title {
+    margin: 1rem;
+    padding: 1rem;
+}
+
+table, th, td {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    padding-right: 60px;
+    border: 1px solid #06446d;
+    border-collapse: collapse;
+    
+}
+
+table {
+    margin: 2rem;
+    padding: 1rem;
+}
+
+.table-header {
+    background-color: #b3d7f0;
+}
 /* LOGO */
 .JAC-logo {
   width: 250px;
