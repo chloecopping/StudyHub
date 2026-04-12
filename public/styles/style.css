@@ -26,13 +26,6 @@ button {
   border: none;
 }
 
-.gallery-item {
-  margin: 2rem;
-}
-
-.gallery-header {
-  margin: 2rem;
-}
 ul li a {
   display: block;
   color: white !important;
@@ -60,6 +53,14 @@ ul li a:hover {
   gap: 1rem;
   padding: 1rem;
   scroll-behavior: smooth;
+}
+
+.gallery-item {
+  margin: 2rem;
+}
+
+.gallery-header {
+  margin: 2rem;
 }
 
 .gallery-title{
