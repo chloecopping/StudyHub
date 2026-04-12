@@ -15,14 +15,23 @@ body {
   background-repeat: no-repeat;
   background-size: cover;
 }
-.mezz {
+
+.second {
+  position: relative;
+  display: inline-block;
+}
+/* .mezz {
   float: left;
   width: 90.3%;
   height: 500vh;
-  /* Image uses Gemini AI to take off measurements*/
+  /* Image uses Gemini AI to take off measurements
   background-image: url(../images/map_mezz.png);
   background-repeat: no-repeat;
   background-size: cover;
+} */
+.mezz {
+  position: relative;
+  display: inline-block;
 }
 /* .first {
   float: left;
@@ -74,6 +83,10 @@ button:hover {
   padding: 0;
   width: 20vh;
   background-color: #00558e;
+}
+
+.JAC-logo {
+  width: 20vh;
 }
 
 li a > .sidebar {
