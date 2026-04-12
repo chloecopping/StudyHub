@@ -6,6 +6,12 @@
     <link rel="stylesheet" href="./styles/listRooms.css" />
     <title>Document</title>
     <script>
+      function updateRoom(roomName) {
+        const button = document.getElementsByClassName("actionBtn");
+        const roomNumber = button.dataset.room;
+        console.log("Clicked room:", roomNumber);
+      }
+
       async function loadRooms() {
         const res = await fetch("/rooms");
         const rooms = await res.json();
@@ -17,6 +23,7 @@
           const div = document.createElement("div");
           div.innerHTML = "";
           const timeDiv = document.createElement("div");
+          const bookedDiv = document.createElement("div");
           div.classList.add("room");
           const li = document.createElement("li");
           const name = document.createElement("h2");
@@ -24,17 +31,31 @@
           const maxCap = document.createElement("p");
           const allTime = document.createElement("div");
           const button = document.createElement("button");
+          const isBooked = document.createElement("p");
+          const isOvertime = document.createElement("p");
           minCap.textContent = ` Minimum Capacity: ${room.minCapacity}`;
           maxCap.textContent = `Maximum Capacity: ${room.maxCapacity}`;
+          isBooked.textContent = `${room.isBooked ? "Room has been booked" : room.isRequested ? "Room has been requested" : "Room is available to use"}`;
+          isOvertime.textContent = `${room.isOvertime ? "Room has gone over limit" : ""}`;
           currentTime.textContent = `Minutes since booked: ${room.bookedTime}`;
           name.textContent = `${room.roomName}`;
           button.textContent = `${room.isBooked ? "Release" : room.isRequested ? "Confirm" : "Available"}`;
+          button.setAttribute("data-room", room.roomName);
+          button.classList.add("actionBtn");
           allTime.appendChild(minCap);
           allTime.appendChild(maxCap);
           timeDiv.appendChild(currentTime);
+          bookedDiv.appendChild(isBooked);
+          bookedDiv.appendChild(isOvertime);
+
+          button.addEventListener("click", () => {
+            updateRoom(button.dataset.room); // non-null assertion
+          });
+
           div.appendChild(li);
           div.appendChild(allTime);
           div.appendChild(timeDiv);
+          div.appendChild(bookedDiv);
           div.appendChild(button);
           li.appendChild(name);
           list.appendChild(div);
