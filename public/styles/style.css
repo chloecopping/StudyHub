@@ -45,6 +45,11 @@ ul li a:hover {
   background-color: #06446d;
 }
 
+.welcomePageContent{
+  margin: 1rem;
+  padding: 1rem;
+}
+
 /* IMAGE GALLERY */
 .gallery {
   display: flex;
@@ -56,6 +61,11 @@ ul li a:hover {
   padding: 1rem;
   margin-bottom: 3rem;
   scroll-behavior: smooth;
+}
+
+.galleryTitle{
+  margin: 1rem;
+  padding: 1rem;
 }
 
 .gallery-item {
@@ -78,20 +88,23 @@ button {
 }
 
 /* FOOTER */
-.footer {
+.footer{
   display: flex;
   justify-content: space-between;
   align-items: center;
 
   background-color: black;
   color: #9199a0;
+  background-color: black;
+  color: #9199a0;
 
   padding: 1rem 2rem;
 
   border-top: 1px solid #333;
+
 }
 
-.footerLinks {
+.footerLinks{
   margin: 1rem;
   padding: 1rem;
   gap: 1.5rem;
@@ -99,26 +112,27 @@ button {
 
 .footerLinks a {
   font-size: 0.9rem;
+  font-size: 0.9rem;
 }
 
-.whiteLogo {
+.whiteLogo{
   padding: 0.5rem;
   margin: 0.5rem;
   max-width: 14rem;
 }
 
-.copyright {
+.copyright{
   margin: 0 3rem;
   font-size: 0.9rem;
   flex: 1;
 }
 
-a:link {
-  color: #9199a0;
+a:link{
+  color:#9199a0;
   text-decoration: none;
 }
 
-a:hover {
+a:hover{
   color: #cfd5db;
   text-decoration: none;
 }
