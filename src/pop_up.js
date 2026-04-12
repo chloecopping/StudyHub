@@ -1,5 +1,33 @@
-function displayAllRoomInfo() {
+function displayAllRoom1() {
   const room = document.getElementById("room1");
+
+  room.textContent = "Hi";
+
+  room.addEventListener("mouseout", function () {
+    room.textContent = "";
+  });
+}
+
+function displayAllRoom2() {
+  const room = document.getElementById("room2");
+
+  room.textContent = "Hi";
+
+  room.addEventListener("mouseout", function () {
+    room.textContent = "";
+  });
+}
+function displayAllRoom3() {
+  const room = document.getElementById("room3");
+
+  room.textContent = "Hi";
+
+  room.addEventListener("mouseout", function () {
+    room.textContent = "";
+  });
+}
+function displayAllRoom4() {
+  const room = document.getElementById("room4");
 
   room.textContent = "Hi";
 
