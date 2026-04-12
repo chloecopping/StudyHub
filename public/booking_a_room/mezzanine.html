@@ -27,17 +27,47 @@
     </ul>
     <div class="first">
       <img src="../images/map_mezz.png" />
-      <button onmouseover="displayAllRoom6()" id="room6"></button>
-      <button onmouseover="displayAllRoom7()" id="room7"></button>
-      <button onmouseover="displayAllRoom8()" id="room8"></button>
-      <button onmouseover="displayAllRoom9()" id="room9"></button>
-      <button onmouseover="displayAllRoom10()" id="room10"></button>
-            <button
+      <button
+        onclick="
+          localStorage.setItem('room', 'M218');
+          location.href = '/single/M218';
+        "
+        id="room6"
+      ></button>
+      <button
+        onclick="
+          localStorage.setItem('room', 'M210');
+          location.href = '/single/M210';
+        "
+        id="room7"
+      ></button>
+      <button
+        onclick="
+          localStorage.setItem('room', 'M206');
+          location.href = '/single/M206';
+        "
+        id="room8"
+      ></button>
+      <button
+        onclick="
+          localStorage.setItem('room', 'M208');
+          location.href = '/single/M208';
+        "
+        id="room9"
+      ></button>
+      <button
+        onclick="
+          localStorage.setItem('room', 'M209');
+          location.href = '/single/M209';
+        "
+        id="room10"
+      ></button>
+      <button
         onclick="
           localStorage.setItem('room', 'M221');
           location.href = '/single/M221';
         "
-        id="room3"
+        id="room16"
       ></button>
     </div>
   </body>
