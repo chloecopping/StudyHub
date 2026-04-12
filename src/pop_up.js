@@ -1,4 +1,9 @@
 function displayAllRoomInfo() {
   const room = document.getElementById("room1");
-  room.append("Hi");
+
+  room.textContent = "Hi";
+
+  room.addEventListener("mouseout", function () {
+    room.textContent = "";
+  });
 }
