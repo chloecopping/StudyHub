@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles/login.css" />
+    <script defer src="../src/Login.js"></script>
+    <title>Login</title>
+    </head>
+    <body>
+
+        <header>
+            <img src="./images/JAC-logo.png" alt="JAC logo" class="logoJAC">
+        </header>
+
+        <main>
+            <div class="pageTitle">
+                <h2>JAC StudyHub</h2>
+            </div>
+
+            <div class="mainContent">
+
+                <div class="loginPrompt">
+                    <h3 class="loginText">
+                    Need a quiet place to focus? <br>
+                    Sign in to your JAC account to book a library study room. 
+                    </h3>
+                </div>
+
+                <form action="actionpage.php" method="post" class="loginForm" onsubmit="handleSubmit(event)">
+
+                    <label for="studentID">Student ID</label>
+                    <input 
+                        type="text"
+                        placeholder="0000000"
+                        name="studentID"
+                        inputmode="numeric"
+                        pattern="[0-9]{7}"
+                        id="studentID"
+                        required
+                    >
+        
+                    <br>
+
+                    <label for="password">Password</label>
+                    <input 
+                        type="password"
+                        placeholder="*********"
+                        name="password"
+                        id="password"
+                        required
+                    >
+        
+                    <br>
+
+                    <button type="submit" class="button"> Login </button>
+
+                </form>
+            </div>
+        </main>
+
+        <div class="footer">
+            <img src="./images/white-JAC-logo.png" alt="JAC logo in the footer" class="whiteLogo">
+            <div class="copyright">
+                <p>Copyright © 2025 John Abbott College</p>
+            </div>
+            <div class="footerLinks">
+                <a href="https://johnabbott.qc.ca/accessibility/">Accessibility</a>
+                <span>|</span>
+                <a href="https://johnabbott.qc.ca/privacy-policy/">Online Privary Statement</a>
+            </div>
+        </div>
+
+    </body>
+
+</html>

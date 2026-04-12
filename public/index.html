@@ -3,7 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>JAC Study Hub</title>
+    <link rel="stylesheet" href="./styles/style.css" />
     <script>
       async function loadRooms() {
         const res = await fetch("/rooms");
@@ -13,7 +14,73 @@
       loadRooms();
     </script>
   </head>
+
   <body>
-    TEST
+    <a href="../index.html">
+      <img src="./images/JAC-logo.png" alt="school-logo" class="JAC-logo" />
+    </a>
+
+    <!-- NAVIGATION BAR -->
+    <ul>
+      <li><a href="./index.html"> Home </a></li>
+      <li><a href="./booking_a_room/firstFloor.html"> Reservations </a></li>
+      <li><a href="./schedule.html"> Schedule </a></li>
+      <li><a href="./listRooms.html"> List of Rooms </a></li>
+    </ul>
+
+    <!-- WELCOME PAGE CONTENT -->
+    <div class="gallery-header">
+      <h2> Welcome to JAC Study Hub! </h2>
+      <p>
+        Book smarter not harder. JAC Study Hub lets students reserve study rooms
+        instantly! No lines, no hassle. Browse availability in real time, secure
+        your spot in seconds (if available), and focus on what actually matters:
+        getting work done.
+      </p>
+    </div>
+
+    <!-- IMAGE GALLERY -->
+    <h2 class="gallery-title"> Our Library </h2>
+
+    <div class="gallery">
+      <!-- FIRST IMAGE -->
+      <a target="_blank" href="../images/library.jpg">
+        <img src="./images/library.jpg" class="gallery-item" />
+      </a>
+
+      <!-- SECOND IMAGE -->
+      <a target="_blank" href="../images/library3.webp">
+        <img src="./images/library3.webp" class="gallery-item" />
+      </a>
+
+      <!-- THIRD IMAGE -->
+      <a target="_blank" href="../images/library4.webp">
+        <img src="./images/library4.webp" class="gallery-item" />
+      </a>
+
+      <!-- FOURTH IMAGE -->
+      <a target="_blank" href="../images/library5.webp">
+        <img src="./images/library5.webp" class="gallery-item" />
+      </a>
+
+      <!-- FIFTH IMAGE -->
+      <a target="_blank" href="../images/library2.webp">
+        <img src="./images/library2.webp" class="gallery-item" />
+      </a>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+      <img src="./images/white-JAC-logo.png" alt="JAC logo in the footer" class="whiteLogo">
+      <div class="copyright">
+        <p>Copyright © 2025 John Abbott College</p>
+      </div>
+
+      <div class="footerLinks">
+        <a href="https://johnabbott.qc.ca/accessibility/">Accessibility</a>
+        <span>|</span>
+        <a href="https://johnabbott.qc.ca/privacy-policy/">Online Privacy Statement</a>
+      </div>
+    </div>
   </body>
 </html>

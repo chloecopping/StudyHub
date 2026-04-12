@@ -6,6 +6,6 @@ dotenv.config();
 const client = new MongoClient(process.env.MONGO_URI!);
 
 export async function getDB() {
-    await client.connect();
+  await client.connect();
   return client.db(process.env.DB_NAME);
 }

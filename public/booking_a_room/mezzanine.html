@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../styles/book.css" />
+    <!-- <link rel="stylesheet" href="../styles/style.css" /> -->
+    <script defer src="../../src/pop_up.js"></script>
+    <title>Mezzanine</title>
+  </head>
+  <body>
+    <a href="../index.html">
+      <!-- Image uses Gemini AI to take off measurements-->
+
+      <img src="../images/JAC-logo.png" alt="school-logo" class="JAC-logo" />
+    </a>
+    <!-- NAVIGATION BAR -->
+    <ul>
+      <li><a href="../index.html"> Home </a></li>
+      <li><a href="./firstFloor.html"> Reservations </a></li>
+      <li><a href="../schedule.html"> Schedule </a></li>
+    </ul>
+    <ul>
+      <li><a href="./firstFloor.html"> First Floor </a></li>
+      <li><a href="./mezzanine.html"> Mezzanine </a></li>
+      <li><a href="secondFloor.html"> Second Floor </a></li>
+    </ul>
+    <div class="first">
+      <img src="../images/map_mezz.png" />
+      <button
+        onclick="
+          localStorage.setItem('room', 'M218');
+          location.href = '../../showRoomInfo.html';
+        "
+        id="room6"
+      ></button>
+      <button
+        onclick="
+          localStorage.setItem('room', 'M210');
+          location.href = '../../showRoomInfo.html';
+        "
+        id="room7"
+      ></button>
+      <button
+        onclick="
+          localStorage.setItem('room', 'M206');
+          location.href = '../../showRoomInfo.html';
+        "
+        id="room8"
+      ></button>
+      <button
+        onclick="
+          localStorage.setItem('room', 'M208');
+          location.href = '../../showRoomInfo.html';
+        "
+        id="room9"
+      ></button>
+      <button
+        onclick="
+          localStorage.setItem('room', 'M209');
+          location.href = '../../showRoomInfo.html';
+        "
+        id="room10"
+      ></button>
+      <button
+        onclick="
+          localStorage.setItem('room', 'M221');
+          location.href = '../../showRoomInfo.html';
+        "
+        id="room16"
+      ></button>
+    </div>
+  </body>
+</html>

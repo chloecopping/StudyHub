@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Show a single Room</title>
+    <script>
+      const name = localStorage.getItem("room");
+
+      document.getElementById("header").innerText = name;
+
+      fetch(`/single/${name}`)
+        .then((res) => res.json())
+        .then((data) => {
+          const room = document.getElementById(room);
+          console.log(room);
+          document.getElementById("#status").append(data.status);
+        });
+      const button = document.getElementById("book");
+      async function requestRoom(roomName) {
+        await fetch("/request-room", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ roomName: roomName }),
+        });
+      }
+      button.addEventListener("click", () => {
+        requestRoom(name);
+      });
+    </script>
+  </head>
+  <body>
+    <div id="singleRoom">
+      <h1 id="header">Loading...</h1>
+      <p id status></p>
+      <button id="book">Request me!</button>
+    </div>
+  </body>
+</html>
