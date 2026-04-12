@@ -3,8 +3,7 @@ import path from "path";
 import { getDB } from "./db.js";
 import { fileURLToPath } from "url";
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
+const __dirname = path.resolve();
 
 const app = express();
 const PORT = 3000;

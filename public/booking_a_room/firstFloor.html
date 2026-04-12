@@ -4,7 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="../styles/book.css" />
-    <link rel="stylesheet" href="../styles/style.css" />
+    <!-- <link rel="stylesheet" href="../styles/style.css" /> -->
+    <script defer src="../../src/pop_up.js"></script>
     <title>First Floor</title>
   </head>
   <body>
@@ -15,21 +16,27 @@
     <ul>
       <li><a href="../index.html"> Home </a></li>
       <li><a href="./firstFloor.html"> Reservations </a></li>
-      <li><a href="listRooms.html"> Schedule </a></li>
+      <li><a href="../schedule.html"> Schedule </a></li>
+    </ul>
+    <ul>
+      <li><a href="./firstFloor.html"> First Floor </a></li>
+      <li><a href="./mezzanine.html"> Mezzanine </a></li>
+      <li><a href="secondFloor.html"> Second Floor </a></li>
     </ul>
     <div class="first">
-      <button>room</button>
-      <button>room</button>
-      <button>room</button>
-      <button>room</button>
-      <button>room</button>
+      <img src="../images/map_firstFloor.png" />
+      <button onmouseover="displayAllRoom1()" id="room1"></button>
+      <button onmouseover="displayAllRoom2()" id="room2"></button>
+      <button onmouseover="displayAllRoom3()" id="room3"></button>
+      <button onmouseover="displayAllRoom4()" id="room4"></button>
+      <button onmouseover="displayAllRoom5()" id="room5"></button>
     </div>
-    <div class="sideBar">
+    <!-- <div class="sideBar">
       <ul class="ulSideBar">
         <li><a href="./firstFloor.html"> First Floor </a></li>
         <li><a href="./mezzanine.html"> Mezzanine </a></li>
         <li><a href="secondFloor.html"> Second Floor </a></li>
       </ul>
-    </div>
+    </div> -->
   </body>
 </html>

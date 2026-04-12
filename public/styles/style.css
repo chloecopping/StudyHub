@@ -22,6 +22,17 @@ ul li {
   float: left;
 }
 
+button {
+  border: none;
+}
+
+.gallery-item {
+  margin: 2rem;
+}
+
+.gallery-header {
+  margin: 2rem;
+}
 ul li a {
   display: block;
   color: white;
@@ -84,6 +95,8 @@ button {
 
   background-color: black;
   color: #9199a0;
+  background-color: black;
+  color: #9199a0;
 
   padding: 1rem 2rem;
 
@@ -98,6 +111,7 @@ button {
 }
 
 .footerLinks a {
+  font-size: 0.9rem;
   font-size: 0.9rem;
 }
 
@@ -122,3 +136,5 @@ a:hover{
   color: #cfd5db;
   text-decoration: none;
 }
+
+

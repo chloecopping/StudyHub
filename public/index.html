@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>JAC Study Hub</title>
     <link rel="stylesheet" href="./styles/style.css" />
-    <script defer src="./backend/main.js"></script>
     <script>
       async function loadRooms() {
         const res = await fetch("/rooms");
@@ -30,22 +29,18 @@
     </ul>
 
     <!-- WELCOME PAGE CONTENT -->
-    <div class="welcomePageContent">
-      <h2>Welcome to JAC Study Hub!</h2>
-      <p>
-        Book smarter not harder. JAC Study Hub lets students reserve study rooms
-        instantly! No lines, no hassle. Browse availability in real time, secure
-        your spot in seconds (if available), and focus on what actually matters:
-        getting work done.
-      </p>
-    </div>
+     <div class="gallery-header">
+    <h2> Welcome to JAC Study Hub! </h2>
+    <p>
+      Book smarter not harder. JAC Study Hub lets students reserve study rooms
+      instantly! No lines, no hassle. Browse availability in real time, secure
+      your spot in seconds (if available), and focus on what actually matters:
+      getting work done.
+    </p>
+     </div>
 
     <!-- IMAGE GALLERY -->
-    <div class="galleryTitle">
-      <h2>Our Library</h2>
-    </div>
-
-    <div class="gallery">
+    <h2 class="gallery-title"> Our Library </h2>
       <!-- FIRST IMAGE -->
       <a target="_blank" href="../images/library.jpg">
         <img src="./images/library.jpg" class="gallery-item" />
