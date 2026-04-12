@@ -1,5 +1,10 @@
 body {
-  display: block;
+  /* display: block; */
+  display: flex;
+  /* height: fit-content;  */
+  /* /* width: fit-content; */
+  max-width: fit-content;
+  max-height: fit-content;
 }
 .second {
   float: left;
@@ -8,6 +13,7 @@ body {
   /* Image uses Gemini AI to take off measurements*/
   background-image: url(../images/map_secondFloor.png);
   background-repeat: no-repeat;
+  background-size: cover;
 }
 .mezz {
   float: left;
@@ -16,31 +22,51 @@ body {
   /* Image uses Gemini AI to take off measurements*/
   background-image: url(../images/map_mezz.png);
   background-repeat: no-repeat;
+  background-size: cover;
 }
-.first {
+/* .first {
   float: left;
   width: 90.3%;
-  height: 500vh;
-  /* Image uses Gemini AI to take off measurements*/
+  height: 400vh;
+  /* Image uses Gemini AI to take off measurements
   background-image: url(../images/map_firstFloor.png);
   background-repeat: no-repeat;
+  flex-wrap: wrap;
+} */
+
+.first {
+  position: relative;
+  display: inline-block;
+}
+
+img > first {
+  float: left;
+  background-repeat: no-repeat;
+  display: block;
+  /* flex-wrap: wrap; */
+  height: 100%;
 }
 
 button {
-  width: 10vh;
+  width: 5vh;
   height: 2vh;
-  background-color: #00558e;
+  background-color: transparent;
 }
 
 button:hover {
   width: 20vh;
   height: 50vh;
+  background-color: #00558e;
 }
 
 .sidebar {
   /* display: block; */
   float: right;
   position: static;
+  background-attachment: fixed;
+  position: absolute;
+  flex-wrap: wrap;
+  height: 100%;
 }
 .ulSideBar {
   list-style-type: none;
@@ -60,4 +86,79 @@ li a > .sidebar {
 li a:hover > .sidebar {
   background-color: #555;
   color: white;
+}
+
+#room1 {
+  /* float: left; */
+  /* margin: 20vh; */
+  flex-grow: inherit;
+  top: -45%;
+  left: 20%;
+  position: inherit;
+  display: flex;
+}
+
+#room2 {
+  flex-grow: inherit;
+  top: -47%;
+  left: 28%;
+  position: inherit;
+}
+
+#room3 {
+  flex-grow: inherit;
+  top: -38%;
+  left: 17.5%;
+  position: inherit;
+}
+
+#room4 {
+  /* margin: 50vh 0vh 0vh 0vh; */
+  flex-grow: inherit;
+  top: -47%;
+  left: 5.5%;
+  position: inherit;
+}
+
+#room5 {
+  /* margin: 50vh 0vh 0vh 0vh; */
+  flex-grow: inherit;
+  top: -38%;
+  position: inherit;
+}
+
+/* NAV BAR */
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  /* overflow: hidden; */
+  background-color: #00558e;
+}
+
+ul li {
+  float: left;
+}
+
+button {
+  border: none;
+}
+
+.gallery-item {
+  margin: 2rem;
+}
+
+.gallery-header {
+  margin: 2rem;
+}
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #06446d;
 }

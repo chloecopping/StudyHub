@@ -35,3 +35,13 @@ function displayAllRoom4() {
     room.textContent = "";
   });
 }
+
+function displayAllRoom5() {
+  const room = document.getElementById("room4");
+
+  room.textContent = "Hi";
+
+  room.addEventListener("mouseout", function () {
+    room.textContent = "";
+  });
+}
