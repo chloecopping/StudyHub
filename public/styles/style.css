@@ -59,7 +59,6 @@ ul li a:hover {
   overflow-x: auto;
   gap: 1rem;
   padding: 1rem;
-  margin-bottom: 3rem;
   scroll-behavior: smooth;
 }
 
