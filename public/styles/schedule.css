@@ -1,0 +1,100 @@
+/* FONT */
+@font-face {
+  font-family: montserrat;
+  src: url(../assets/Montserrat/Montserrat-VariableFont_wght.ttf);
+}
+
+body {
+  font-family: "montserrat";
+  margin: 0;
+}
+
+/* NAV BAR */
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #00558e;
+}
+
+ul li {
+  float: left;
+}
+
+button {
+  border: none;
+}
+
+ul li a {
+  display: block;
+  color: white !important;
+  text-align: center;
+  padding: 1rem;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #06446d;
+}
+
+/* LOGO */
+.JAC-logo {
+  width: 250px;
+  height: auto;
+}
+
+button {
+  border: none;
+}
+
+/* FOOTER */
+.footer{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background-color: black;
+  color: #9199a0;
+  background-color: black;
+  color: #9199a0;
+
+  padding: 1rem 2rem;
+
+  border-top: 1px solid #333;
+}
+
+.footerLinks{
+  margin: 1rem;
+  padding: 1rem;
+  gap: 1.5rem;
+}
+
+.footerLinks a {
+  font-size: 0.9rem;
+  font-size: 0.9rem;
+}
+
+.whiteLogo{
+  padding: 0.5rem;
+  margin: 0.5rem;
+  max-width: 14rem;
+}
+
+.copyright{
+  margin: 0 3rem;
+  font-size: 0.9rem;
+  flex: 1;
+}
+
+a:link{
+  color:#9199a0;
+  text-decoration: none;
+}
+
+a:hover{
+  color: #cfd5db;
+  text-decoration: none;
+}
+
+
