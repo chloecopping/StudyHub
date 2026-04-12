@@ -63,8 +63,8 @@ ul li a:hover {
   scroll-behavior: smooth;
 }
 
-.galleryTitle{
-  margin: 1rem;
+.gallery-title{
+  margin: 0 1rem ;
   padding: 1rem;
 }
 
