@@ -115,26 +115,6 @@ function displayAllRoom13() {
   });
 }
 
-function displayAllRoom14() {
-  const room = document.getElementById("room4");
-
-  room.textContent = "Hi";
-
-  room.addEventListener("mouseout", function () {
-    room.textContent = "";
-  });
-}
-
-function displayAllRoom15() {
-  const room = document.getElementById("room4");
-
-  room.textContent = "Hi";
-
-  room.addEventListener("mouseout", function () {
-    room.textContent = "";
-  });
-}
-
 function displayAllRoom16() {
   const room = document.getElementById("room4");
 

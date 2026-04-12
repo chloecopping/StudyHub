@@ -194,7 +194,8 @@ li a:hover > .sidebar {
 #room11 {
   /* margin: 50vh 0vh 0vh 0vh; */
   flex-grow: inherit;
-  top: -38%;
+  top: -45%;
+  left: 20%;
   position: inherit;
   background-color: #000;
 }
@@ -202,7 +203,8 @@ li a:hover > .sidebar {
 #room12 {
   /* margin: 50vh 0vh 0vh 0vh; */
   flex-grow: inherit;
-  top: -38%;
+  top: -45%;
+  left: 9%;
   position: inherit;
   background-color: #000;
 }
@@ -210,23 +212,8 @@ li a:hover > .sidebar {
 #room13 {
   /* margin: 50vh 0vh 0vh 0vh; */
   flex-grow: inherit;
-  top: -38%;
-  position: inherit;
-  background-color: #000;
-}
-
-#room14 {
-  /* margin: 50vh 0vh 0vh 0vh; */
-  flex-grow: inherit;
-  top: -38%;
-  position: inherit;
-  background-color: #000;
-}
-
-#room15 {
-  /* margin: 50vh 0vh 0vh 0vh; */
-  flex-grow: inherit;
-  top: -38%;
+  top: -45%;
+  left: 20%;
   position: inherit;
   background-color: #000;
 }
