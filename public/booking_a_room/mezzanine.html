@@ -6,10 +6,12 @@
     <link rel="stylesheet" href="../styles/book.css" />
     <!-- <link rel="stylesheet" href="../styles/style.css" /> -->
     <script defer src="../../src/pop_up.js"></script>
-    <title>First Floor</title>
+    <title>Mezzanine</title>
   </head>
   <body>
     <a href="../index.html">
+      <!-- Image uses Gemini AI to take off measurements-->
+
       <img src="../images/JAC-logo.png" alt="school-logo" class="JAC-logo" />
     </a>
     <!-- NAVIGATION BAR -->
@@ -25,11 +27,18 @@
     </ul>
     <div class="first">
       <img src="../images/map_mezz.png" />
-      <button onmouseover="displayAllRoom1()" id="room11"></button>
-      <button onmouseover="displayAllRoom2()" id="room12"></button>
-      <button onmouseover="displayAllRoom3()" id="room13"></button>
-      <button onmouseover="displayAllRoom4()" id="room14"></button>
-      <button onmouseover="displayAllRoom5()" id="room15"></button>
+      <button onmouseover="displayAllRoom6()" id="room6"></button>
+      <button onmouseover="displayAllRoom7()" id="room7"></button>
+      <button onmouseover="displayAllRoom8()" id="room8"></button>
+      <button onmouseover="displayAllRoom9()" id="room9"></button>
+      <button onmouseover="displayAllRoom10()" id="room10"></button>
+            <button
+        onclick="
+          localStorage.setItem('room', 'M221');
+          location.href = '/single/M221';
+        "
+        id="room3"
+      ></button>
     </div>
   </body>
 </html>

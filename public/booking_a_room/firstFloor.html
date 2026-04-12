@@ -5,12 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="../styles/book.css" />
     <!-- <link rel="stylesheet" href="../styles/style.css" /> -->
-    <script>
-    </script>
+    <!-- <script defer src="../../src/pop_up.js"></script> -->
+    <!-- <script defer src="../../src/bookaroom.ts"></script> -->
     <title>First Floor</title>
   </head>
   <body>
     <a href="../index.html">
+      <!-- Image uses Gemini AI to take off measurements-->
+
       <img src="../images/JAC-logo.png" alt="school-logo" class="JAC-logo" />
     </a>
     <!-- NAVIGATION BAR -->
@@ -26,18 +28,41 @@
     </ul>
     <div class="first">
       <img src="../images/map_firstFloor.png" />
-      <button" id="room1"></button>
-      <button onmouseover="displayAllRoom2()" id="room2"></button>
-      <button onmouseover="displayAllRoom3()" id="room3"></button>
-      <button onmouseover="displayAllRoom4()" id="room4"></button>
-      <button onmouseover="displayAllRoom5()" id="room5"></button>
+      <button
+        onclick="
+          localStorage.setItem('room', 'L122');
+          location.href = '/single/L122';
+        "
+        id="room1"
+      ></button>
+      <button
+        onclick="
+          localStorage.setItem('room', 'L120');
+          location.href = '/single/L120';
+        "
+        id="room2"
+      ></button>
+      <button
+        onclick="
+          localStorage.setItem('room', 'L114');
+          location.href = '/single/L114';
+        "
+        id="room3"
+      ></button>
+      <button
+        onclick="
+          localStorage.setItem('room', 'L120');
+          location.href = '/single/L120';
+        "
+        id="room4"
+      ></button>
+      <button
+        onclick="
+          localStorage.setItem('room', 'L118');
+          location.href = '/single/L118';
+        "
+        id="room5"
+      ></button>
     </div>
-    <!-- <div class="sideBar">
-      <ul class="ulSideBar">
-        <li><a href="./firstFloor.html"> First Floor </a></li>
-        <li><a href="./mezzanine.html"> Mezzanine </a></li>
-        <li><a href="secondFloor.html"> Second Floor </a></li>
-      </ul>
-    </div> -->
   </body>
 </html>
