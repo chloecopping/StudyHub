@@ -1,4 +1,4 @@
-interface room {
+export interface room {
   roomName: string;
   minCapacity: number;
   maxCapacity: number;
@@ -15,7 +15,6 @@ async function loadRooms(): Promise<room[]> {
   const rooms = await res.json();
   return rooms;
 }
-loadRooms();
 
 function bookARoom(room: room) {
   if (!room.isBooked) {
