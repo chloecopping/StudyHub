@@ -12,13 +12,12 @@ async function startWorker() {
 
   setInterval(async () => {
     // Update all booked rooms that haven't reached 120 minutes
+    await rooms.updateMany({ isBooked: true }, { $inc: { bookedTime: 1 } });
     await rooms.updateMany(
-      { isBooked: true, bookedTime: { $lt: 120 } },
-      { $inc: { bookedTime: 1 } },
+      { bookedTime: { $gt: 120 } },
+      { $set: { isOvertime: true } },
     );
-
     console.log("Updated booked rooms by +1 minute");
-    console.log(rooms);
   }, 60_000); // 60 seconds
 }
 

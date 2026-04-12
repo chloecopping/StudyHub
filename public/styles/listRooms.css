@@ -124,12 +124,27 @@ a:hover {
 .room {
   display: flex;
   align-items: center;
+  justify-content: space-between;
   margin: 25px;
   color: black;
+  width: 900px; /* keeps everything aligned */
 }
 
 .oneRoom {
   background: white;
   background-color: white;
   color: black;
+  display: grid;
+  align-items: center;
+  justify-content: space-between;
+  justify-self: center;
+  gap: 20px;
+}
+
+.room p {
+  margin: 3px 0;
+}
+
+.room {
+  line-height: 1.4;
 }
