@@ -6,16 +6,13 @@
     <link rel="stylesheet" href="../styles/book.css" />
     <!-- <link rel="stylesheet" href="../styles/style.css" /> -->
     <!-- <script defer src="../../src/pop_up.js"></script> -->
-    <script defer src="../../src/bookaroom.ts"></script>
-    <script>
-      function displayRoom() {
-        bookARoom();
-      }
-    </script>
+    <!-- <script defer src="../../src/bookaroom.ts"></script> -->
     <title>First Floor</title>
   </head>
   <body>
     <a href="../index.html">
+      <!-- Image uses Gemini AI to take off measurements-->
+
       <img src="../images/JAC-logo.png" alt="school-logo" class="JAC-logo" />
     </a>
     <!-- NAVIGATION BAR -->
@@ -31,11 +28,41 @@
     </ul>
     <div class="first">
       <img src="../images/map_firstFloor.png" />
-      <button id="room1"></button>
-      <button id="room2"></button>
-      <button id="room3"></button>
-      <button id="room4"></button>
-      <button id="room5" onclick="displayRoom()"></button>
+      <button
+        onclick="
+          localStorage.setItem('room', 'L122');
+          location.href = '/single/L122';
+        "
+        id="room1"
+      ></button>
+      <button
+        onclick="
+          localStorage.setItem('room', 'L120');
+          location.href = '/single/L120';
+        "
+        id="room2"
+      ></button>
+      <button
+        onclick="
+          localStorage.setItem('room', 'L114');
+          location.href = '/single/L114';
+        "
+        id="room3"
+      ></button>
+      <button
+        onclick="
+          localStorage.setItem('room', 'L120');
+          location.href = '/single/L120';
+        "
+        id="room4"
+      ></button>
+      <button
+        onclick="
+          localStorage.setItem('room', 'L118');
+          location.href = '/single/L118';
+        "
+        id="room5"
+      ></button>
     </div>
   </body>
 </html>
