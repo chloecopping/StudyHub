@@ -140,6 +140,97 @@ li a:hover > .sidebar {
   position: inherit;
 }
 
+#room6 {
+  /* margin: 50vh 0vh 0vh 0vh; */
+  flex-grow: inherit;
+  top: -42%;
+  left: 12%;
+  position: inherit;
+  background-color: #000;
+}
+
+#room7 {
+  /* margin: 50vh 0vh 0vh 0vh; */
+  flex-grow: inherit;
+  top: -56%;
+  left: 39%;
+  position: inherit;
+  background-color: #000;
+}
+#room8 {
+  /* margin: 50vh 0vh 0vh 0vh; */
+  flex-grow: inherit;
+  top: -45%;
+  left: 34.5%;
+  position: inherit;
+  background-color: #000;
+}
+#room9 {
+  /* margin: 50vh 0vh 0vh 0vh; */
+  flex-grow: inherit;
+  top: -42%;
+  left: 40%;
+  position: inherit;
+  background-color: #000;
+}
+#room10 {
+  /* margin: 50vh 0vh 0vh 0vh; */
+  flex-grow: inherit;
+  top: -72%;
+  left: 36.5%;
+  position: inherit;
+  background-color: #000;
+}
+
+#room16 {
+  /* margin: 50vh 0vh 0vh 0vh; */
+  flex-grow: inherit;
+  top: -72%;
+  left: -6%;
+  position: inherit;
+  background-color: #000;
+}
+
+#room11 {
+  /* margin: 50vh 0vh 0vh 0vh; */
+  flex-grow: inherit;
+  top: -38%;
+  position: inherit;
+  background-color: #000;
+}
+
+#room12 {
+  /* margin: 50vh 0vh 0vh 0vh; */
+  flex-grow: inherit;
+  top: -38%;
+  position: inherit;
+  background-color: #000;
+}
+
+#room13 {
+  /* margin: 50vh 0vh 0vh 0vh; */
+  flex-grow: inherit;
+  top: -38%;
+  position: inherit;
+  background-color: #000;
+}
+
+#room14 {
+  /* margin: 50vh 0vh 0vh 0vh; */
+  flex-grow: inherit;
+  top: -38%;
+  position: inherit;
+  background-color: #000;
+}
+
+#room15 {
+  /* margin: 50vh 0vh 0vh 0vh; */
+  flex-grow: inherit;
+  top: -38%;
+  position: inherit;
+  background-color: #000;
+}
+
 /* NAV BAR */
 ul {
   list-style-type: none;
